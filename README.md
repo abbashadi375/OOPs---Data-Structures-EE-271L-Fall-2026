@@ -136,16 +136,16 @@ This repository includes practical laboratory exercises covering different progr
 
 | Lab No. | Laboratory Topic |
 |:---:|:---|
-| 01 | Introduction to Object-Oriented Programming |
-| 02 | Classes and Objects |
-| 03 | Attributes and Methods |
-| 04 | Constructors and Object Initialization |
-| 05 | Encapsulation |
-| 06 | Inheritance |
-| 07 | Polymorphism |
-| 08 | Operator Overloading |
-| 09 | Exception Handling |
-| 10 | Abstract Classes and Complex Inheritance |
+| 01 | Introduction to Python, Installation and Practice |
+| 02 | Python Basic Data Types |
+| 03 | Lists and Tuples |
+| 04 | Dictionaries |
+| 05 | Defining Your Own Functions |
+| 06 | Classes, Objects and Instance State |
+| 07 | Properties and Object Representation |
+| 08 | Instance, Class and Static Methods |
+| 09 | Fundamental Inheritance and Polymorphism |
+| 10 | Abstract and Complex Inheritance |
 
 ---
 
